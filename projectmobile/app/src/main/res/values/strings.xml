@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">projectmobile</string>
+
+    <string-array name="user_roles">
+        <item>Job Seeker</item>
+        <item>Employer</item>
+    </string-array>
+
+    <string-array name="job_types">
+        <item>Semua</item>
+        <item>Full-time</item>
+        <item>Part-time</item>
+        <item>Freelance</item>
+    </string-array>
+
+    <string-array name="job_types_form">
+        <item>Full-time</item>
+        <item>Part-time</item>
+        <item>Freelance</item>
+    </string-array>
+
+    <string-array name="job_statuses">
+        <item>Aktif</item>
+        <item>Nonaktif</item>
+    </string-array>
+
+    <string-array name="applicant_statuses">
+        <item>Submitted</item>
+        <item>Reviewed</item>
+        <item>Shortlisted</item>
+        <item>Rejected</item>
+    </string-array>
+
+    <string name="register_have_account">Sudah punya akun? &lt;b&gt;Login di sini&lt;/b&gt;</string>
+    <string name="login_no_account">Belum punya akun? &lt;b&gt;Registrasi di sini&lt;/b&gt;</string>
+</resources>

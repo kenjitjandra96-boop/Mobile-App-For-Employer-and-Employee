@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFDDE9FF</color>
+    <color name="purple_500">#FF4F8FF9</color>
+    <color name="purple_700">#FF2C5FCD</color>
+    <color name="teal_200">#FF7FD8FF</color>
+    <color name="teal_700">#FF4EC9E6</color>
+    <color name="black">#FF1F2A44</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="soft_blue_background">#F2F6FF</color>
+    <color name="slate_gray">#5A6A85</color>
+    <color name="text_primary">#1F2A44</color>
+    <color name="text_secondary">#5A6A85</color>
+    <color name="header_blue_start">#6A7BFF</color>
+    <color name="header_blue_end">#5CC6FF</color>
+    <color name="bookmark_active">#FFC107</color>
+    <color name="bookmark_inactive">#FFB0BEC5</color>
+</resources>
